@@ -25,3 +25,18 @@
 .itim-checklist label:focus-within{outline:2px solid #80b1fc;outline-offset:3px;border-radius:5px}
 .itim-workspace .itim-attention-row .itim-attention-end{min-width:115px}
 @media(max-width:680px){.itim-checklist{padding:12px}.itim-checklist label{font-size:12px}}
+
+/* Sector playbook and shift/usage controls share PRIME's existing surface and type scale. */
+.itim-operations{border-color:#d6e4f5;background:linear-gradient(135deg,#fff 0%,#f7faff 100%)}
+.itim-operations .itim-eyebrow{margin:0 0 6px}.itim-operation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.itim-operation-card{display:flex;flex-direction:column;gap:8px;min-width:0;border:1px solid #dce7f5;border-radius:11px;background:#fff;padding:14px}
+.itim-operation-card strong{font-size:13px;color:#213d5c;line-height:1.4}.itim-operation-card small{font-size:11px;color:#607997;line-height:1.5}
+.itim-job-kind{align-self:flex-start;color:#1e569f;background:#ebf3ff;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:760}
+.itim-operation-footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:15px;border-top:1px solid #e6eef8;padding-top:13px}
+.itim-operation-footer>span{display:inline-flex;align-items:center;gap:6px;color:#617b99;font-size:11px;margin-right:auto}
+.itim-check-confirm{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:#39526c;line-height:1.5;border:1px solid #d7e5f4;border-radius:10px;background:#f8fbff;padding:12px}
+.itim-check-confirm input{width:19px;height:19px;margin:0;flex:0 0 19px;accent-color:#245ed7}
+.itim-check-confirm:focus-within{outline:2px solid #80b1fc;outline-offset:2px}
+.itim-btn,.itim-link,.itim-connect,.itim-industry-card,.itim-modal .itim-dialog-close{min-height:44px}
+@media(max-width:880px){.itim-operation-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.itim-operations .itim-panel-head{align-items:flex-start}.itim-operation-footer>span{flex-basis:100%}.itim-operation-footer .itim-btn{flex:1;white-space:normal}.itim-operation-card{padding:12px}}

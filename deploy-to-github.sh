@@ -36,7 +36,7 @@ files=(index.html app.js data.js styles.css pim.js pim.css tim.js tim.css
        prime-dialog-ux.js prime-dialog-ux.css prime-polish.css
        README.md .nojekyll .gitignore assets/prime-mark.svg assets/js/qrcode.js
        tests/qa.mjs tests/interactions.mjs tests/pim.mjs tests/pim-integration.mjs tests/pim-workflows.mjs tests/dashboard-ux.mjs
-       tests/modal-contract.mjs tests/tim-domain.mjs tests/tim-integration.mjs tests/tim-industrial.mjs tests/tim-industrial-ui.mjs tests/tim-closeout.mjs tests/tim-industry-screens.mjs
+       tests/modal-contract.mjs tests/tim-domain.mjs tests/tim-integration.mjs tests/tim-industrial.mjs tests/tim-industrial-ui.mjs tests/tim-closeout.mjs tests/tim-industry-screens.mjs tests/tim-operations.mjs
        docs/UI-REVIEW.md docs/REVIEW-GUIDE.md docs/PIM-INVENTORY-RESEARCH.md docs/PIM-QA-REPORT.md docs/PIM-DASHBOARD-UX-UPDATE.md
        docs/TIM-INDUSTRY-CONTROL.md docs/PIM-TIM-UX-QA-2026-11-05.md deploy-to-github.sh)
 for rel in "${files[@]}"; do

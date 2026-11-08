@@ -19,7 +19,7 @@ Open `http://localhost:8000/#/pim/dashboard`. You can switch PIM/RIM/TIM via pro
 - **Dashboard**: product promotion carousel, subscription summary, four quick actions, inventory snapshot, filtered attention list, product status, wallet demo, low stock/requests, expandable activity/controls and analytical summaries.
 - **Mobile**: top product selector, search/scan, responsive KPI tiles and record cards, product tiles, dedicated five-item bottom navigation.
 - **PIM**: full material-request, catalogue, inventory, purchasing, allocation, stock-count, transfer, replenishment, supplier and asset workflows, with browser-local validation.
-- **TIM**: 11 sector configurations (aviation, maritime, steel, oil/gas, construction, manufacturing, utilities, mining, rail, ports and aerospace), tools and equipment, toolboxes, issue/return, inspections, calibration, industrial exceptions and workpack controls. New tool registration starts in quarantine, pending inspection.
+- **TIM**: 11 sector configurations (aviation, maritime, steel, oil/gas, construction, manufacturing, utilities, mining, rail, ports and aerospace), 33 job types with sector-specific reference checks, toolboxes, issue/return, inspections, calibration, certificate references, shift handovers, usage-hour service holds, industrial exceptions and workpack controls. New tool registration starts in quarantine with category-based inspection and certification requirements.
 - **RIM**: original retail pages and workflows preserved.
 
 ## Technical architecture
@@ -78,7 +78,7 @@ This is an **interactive review frontend**. Demonstration signatures, permission
 Updated 5 November 2026.
 
 ## PIM, RIM and TIM polish — November 2026
-- App Walkthrough is permanently visible after Documents in the sidebar for every product and opens a five-step interactive centred modal.
+- Product Walkthrough is permanently visible after Documents in the sidebar for every product and opens a five-step interactive centred modal.
 - Record details for PIM and TIM now open as centred modal windows at desktop and mobile widths, retaining original domain actions and validations.
 - The shared RIM record pages have a concise product-specific summary and refined reusable table, filter, status and action styling. POS stays linked to its current demonstration logic.
 - Wallet balance includes a contrasting white Top up wallet button. Its amount form is a **preview only**; no payments, actual balance updates or external transactions occur.
