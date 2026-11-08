@@ -9,7 +9,7 @@ test('PIM form labels keep their required markers inline',pim.includes('pim-fiel
 test('PIM form has named, described dialog and action footer',pim.includes('aria-describedby="pim-form-help"')&&pim.includes('pim-form-footer'));
 test('TIM form uses action-specific submit labels',tim.includes("issue:'Confirm issue'")&&tim.includes("calibration:'Save calibration'"));
 test('TIM tool details are a drawer with issue restrictions',tim.includes('itim-detail-drawer')&&tim.includes('Not cleared for issue')&&tim.includes('E.toolBlocks(item)'));
-test('TIM filters by site when locations are available',tim.includes("ui.site==='All'||!siteScoped"));
+test('TIM filters by the actual linked record site',tim.includes('site=record?.site||record?.location||linked?.site||linked?.location')&&tim.includes("ui.site==='All'||!site||site===ui.site"));
 test('TIM summary does not link View all back to same page',!tim.includes("${link('View all',ui.lastPage)}"));
 test('Modal UI traps keyboard focus across products',ux.includes("if(e.key!=='Tab')return")&&ux.includes('dlg.contains(document.activeElement)'));
 test('Mobile modal uses bottom-sheet layout and constrained height',css.includes('@media(max-width:720px)')&&css.includes('max-height:min(95dvh,950px)'));

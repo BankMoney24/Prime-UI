@@ -37,3 +37,31 @@ Separate reference templates from physical serialised toolboxes. IDs must exist,
 ## Verification
 
 Run all Node tests in `tests/`. New suites are `tim-closeout.mjs` (16 domain checks) and `tim-industry-screens.mjs` (6 integrated UI checks). Existing PIM/RIM/TIM suites must also continue to pass. The deployment script includes industrial JS, stylesheet, QR library and all tests. Do not treat a passing test suite as evidence that the production PHP workflows were exercised.
+
+## Sector operations extension — November 2026
+
+The 11 profiles now have 33 selectable job types, with three operating examples per industry. They affect the request and issue workflow, not just dashboard labels. A critical job requires its sector-specific evidence reference before a request can be created or an approved kit issued. The reference is captured as text and is not validated against an external permit or work management system.
+
+| Sector | Controlled job examples |
+|---|---|
+| Aviation | Engine/borescope task, FOD-sensitive closeout |
+| Marine and shipbuilding | Lifting/load test, enclosed-space or hot work |
+| Steel/fabrication | Crane/heavy lift, hot-work repair |
+| Oil and gas | Ex-zone intervention, pressure testing |
+| Construction | Suspended load, work at height |
+| Manufacturing | Torque programme, quality rework |
+| Utilities | High-voltage switching, controlled electrical testing |
+| Mining | Underground access, rescue-gear deployment |
+| Rail | Track possession, axle/brake testing |
+| Ports | Gantry isolation, container lift |
+| Aerospace | NDT traveller, FOD-sensitive assembly |
+
+Additional browser-local workflows:
+
+1. A two-lead shift handover captures the site, open tool issues and investigations, notes and acknowledgement. It does not transfer custody or resolve those records.
+2. Equipment usage logs increment an observed hours counter. When the configured interval is reached, new issue is blocked until maintenance closeout records a new service baseline. Work-order labour hours do not increment the equipment meter.
+3. Registered tools inherit applicable certificate/calibration/inspection requirements from their industry category. Ambiguous safety categories conservatively require every applicable control; new records remain quarantined until their checks are completed.
+4. Certificate reference recording captures issuer, expiry and rated load for lifting gear. A future date alone does not prove certificate authenticity.
+5. The industry page and dashboard display job cards, handover focus and sector-specific handback checks. Site filters are resolved against linked records rather than merely visible table text.
+
+Use `node tests/tim-operations.mjs` for new domain scenarios and `node tests/tim-industry-screens.mjs` for the extended views. Real permit approval, immutable audit, connected PIM stock, authentication, live scanning and regulatory equipment release are still outside this frontend demonstration.
